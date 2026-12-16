@@ -33,6 +33,22 @@ Drag tabs to rearrange the panels. Double-click a tab to maximize or
 restore its group. Use **Views** to reopen a panel or **Reset layout** to
 restore the four default panels.
 
+## Open the debugger mockup
+
+The mockup shows the debugger components in their planned layout. It plays a
+recorded run of a small program, so it needs no backend. The workspace does not
+use these components yet.
+
+```sh
+cd ui/frontend
+npm ci
+npm run mockup
+```
+
+Open <http://localhost:5174>. Select **Send and continue** and then **Continue**
+to reach the crash. The bar at the bottom jumps to the main states and shows
+others, such as a lost connection.
+
 ## Verify the UI
 
 From the repository root, run the backend test and check the frontend.

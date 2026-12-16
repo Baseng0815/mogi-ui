@@ -11,7 +11,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "test": "node --test \"src/**/*.test.ts\"",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "mockup": "vite --config vite.mockup.config.ts"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
