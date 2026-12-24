@@ -3,9 +3,13 @@
 The web workspace saves your panel layout in the browser. The panels are
 empty, and the backend currently serves only a health check.
 
-Use nightly Rust, Node.js 22.18 or later, and npm. To get these tools from
-the Nix development shell, run `nix develop`.
-The UI runs without Docker or guest images.
+The UI uses nightly Rust, Node.js 22.18 or later, and npm. It runs without
+Docker or guest images.
+
+With Nix and the direnv shell hook enabled, run `direnv allow` once at the
+repository root. direnv then loads the development tools when you enter
+the workspace and unloads them when you leave. You can also run
+`nix develop` to open an interactive zsh with the same tools.
 
 Start both terminals at the repository root. In the first terminal, start
 the Axum backend.

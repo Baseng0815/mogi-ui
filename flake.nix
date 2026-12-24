@@ -45,6 +45,12 @@
             (rustToolchain pkgs)
             pkgs.nodejs
           ];
+
+          shellHook = ''
+            if [[ $- == *i* ]]; then
+              exec ${pkgs.lib.getExe pkgs.zsh}
+            fi
+          '';
         };
       });
 
